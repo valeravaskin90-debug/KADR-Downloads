@@ -8,6 +8,8 @@
 
 KADR is a local assistant for KOMPAS-3D by **vasky**. Describe a part in Russian, review the interpreted dimensions, and approve the build. Optionally connect a local Qwen model through Ollama for free-form requests. The resulting model can be edited in KOMPAS-3D.
 
+[![KADR roadmap: released Preview, full KOMPAS-3D workflow, general-purpose modeling and KADR Studio](images/roadmap-en.png)](ROADMAP.md#development-roadmap)
+
 ## First launch
 
 1. Extract the entire ZIP and run `KADR.exe`. Python is bundled.
