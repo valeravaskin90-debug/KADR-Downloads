@@ -4,7 +4,7 @@
 
 **[Download for Windows x64 · ZIP, 28.6 MB](https://github.com/valeravaskin90-debug/KADR-Downloads/releases/download/kadr-preview-2026.12.06/KADR-Preview-Windows-x64.zip)**
 
-[All releases](https://github.com/valeravaskin90-debug/KADR-Downloads/releases) · [Русский](README.md) · [Logo and posters](BRAND.md)
+[All releases](https://github.com/valeravaskin90-debug/KADR-Downloads/releases) · [Development roadmap](ROADMAP.md#development-roadmap) · [Русский](README.md) · [Logo and posters](BRAND.md)
 
 KADR is a local assistant for KOMPAS-3D by **vasky**. Describe a part in Russian, review the interpreted dimensions, and approve the build. Optionally connect a local Qwen model through Ollama for free-form requests. The resulting model can be edited in KOMPAS-3D.
 
